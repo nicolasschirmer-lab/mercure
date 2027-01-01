@@ -14,3 +14,25 @@ jobs:
         with:
           node-version: '24'
       - run: npm test
+  console:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: apps/console
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm install --no-fund
+      - run: npm run build
+      - run: npm audit --audit-level=high
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mercure-console-candidate
+          path: apps/console/dist/console
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mercure-console-lock-candidate
+          path: apps/console/package-lock.json
