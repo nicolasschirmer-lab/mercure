@@ -37,3 +37,5 @@ jobs:
         run: psql -X -v ON_ERROR_STOP=1 -f db/tests/reserve.sql
       - name: Verify concurrent reservations
         run: bash db/tests/concurrency.sh
+      - name: Verify settlement and release
+        run: psql -X -v ON_ERROR_STOP=1 -f db/tests/finalize.sql
