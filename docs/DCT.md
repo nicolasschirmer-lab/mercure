@@ -10,3 +10,6 @@ Verrouiller la ligne budget avant réservation ; vérifier consommation et rése
 
 ## Tests
 Calcul exact, rejet entrées invalides, isolation tenant, doublons, limites de période, concurrence, échec fermé, rapprochement et libération. Tests PostgreSQL et Angular à réaliser. Aucune intégration payante.
+
+## Incrément frontend et qualification
+Angular 22.3.2 et TypeScript 6.0 candidats : build et audit high réussis au run 53081850983. ADR-001 documente la migration. Console locale sans API, simulation EUR uniquement, calcul entier partagé avec le moteur. Quatre scénarios Playwright Chromium couvrent refus, autorisation, limite exacte et saisie invalide ; run 53082003294 en cours. Lock candidat archivé mais non versionné ; npm ci et qualification indépendante restent bloquants. Le registre mémoire ne fournit ni persistance ni isolation tenant ni atomicité interprocessus.
