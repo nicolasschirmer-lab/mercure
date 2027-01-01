@@ -1,6 +1,6 @@
 {
   "project": "MERCURE",
-  "version": 5,
+  "version": 6,
   "observedOn": "2027-01-01",
   "items": [
     {
@@ -164,6 +164,126 @@
       "priority": "P1",
       "acceptance": "Tests indépendants, sécurité et preuves de promotion",
       "dependency": "Clôture S0 et qualification indépendante"
+    },
+    {
+      "ref": "MER-ROI-001",
+      "title": "Référentiel des investissements",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P1",
+      "acceptance": "Flux sourcés, devise et horizon",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-002",
+      "title": "Moteur TCO et ROI",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P1",
+      "acceptance": "Coût nul indéfini, calcul reproductible",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-003",
+      "title": "Valorisation des gains de productivité",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P1",
+      "acceptance": "Séparer économies et productivité sans double comptage",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-004",
+      "title": "ROI prévisionnel et réel",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P1",
+      "acceptance": "Séparer hypothèses et observations",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-005",
+      "title": "VAN, TRI et Payback",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P1",
+      "acceptance": "Taux explicite, TRI ambigu signalé",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-006",
+      "title": "Scénarios pessimiste, nominal, optimiste",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P1",
+      "acceptance": "Hypothèses versionnées",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-007",
+      "title": "Comparateur multiprojet",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P1",
+      "acceptance": "Comparaison à horizon et devise cohérents",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-008",
+      "title": "Tableau de bord Angular",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P1",
+      "acceptance": "Affichage hypothèses et incertitude",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-009",
+      "title": "API REST autonome",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P1",
+      "acceptance": "OpenAPI, scopes et isolation tenant",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-010",
+      "title": "Intégration ATLAS et MAESTRO",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P1",
+      "acceptance": "Priorisation sans autorisation financière implicite",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-011",
+      "title": "Qualification Sentinelle",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P1",
+      "acceptance": "Tests indépendants et intégrés",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-012",
+      "title": "Alertes de dérive de rentabilité",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P2",
+      "acceptance": "Alertes dédupliquées et auditables",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
     }
   ]
 }
