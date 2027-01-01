@@ -45,3 +45,17 @@ jobs:
           path: |
             apps/console/audit-report.json
             apps/console/package-lock.json
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: apps/console
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm install --no-fund --no-save @playwright/test
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test
