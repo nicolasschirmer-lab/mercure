@@ -41,3 +41,5 @@ jobs:
         run: psql -X -v ON_ERROR_STOP=1 -f db/tests/finalize.sql
       - name: Verify audit evidence
         run: psql -X -v ON_ERROR_STOP=1 -f db/tests/audit.sql
+      - name: Verify audit protection
+        run: psql -X -v ON_ERROR_STOP=1 -f db/tests/audit-protection.sql
