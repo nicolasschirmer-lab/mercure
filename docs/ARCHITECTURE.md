@@ -19,3 +19,6 @@ Contrats CITADEL/NOVA, granularité des tarifs, politique de rétention, benchma
 
 ## Socle candidat observé
 Angular 22.3.2 / TypeScript 6.0 / Node 24 : ADR-001. CI moteur, console et navigateur positive au run 53082075012. Le run 53082235722 confirme npm ci, audit high et build sur manifestes générés ; archivage et versionnement restent à vérifier. Aucun environnement distant ni isolation tenant effective livrés. Qualification indépendante et promotion restent interdites tant que les critères S0-EXIT-CHECKLIST ne sont pas satisfaits.
+
+## Simulation décisionnelle — ADR-ROI-002
+Bibliothèque de modèles versionnés, référence statu quo, scénarios paramétrables et moteur déterministe de flux incrémentaux. Sensibilité, seuil inverse, comparaison multicritère, historique immuable (entrées, hypothèses, version moteur, résultats), exports PDF/Excel. API autonome et console Angular ; isolation tenant, provenance, devise, horizon et audit. Monte-Carlo reproductible et recommandations explicables en S2 sous réserve de données suffisantes. ATLAS et MAESTRO consommateurs en lecture ; aucun engagement financier automatique. Tests Sentinelle : cas de référence, coût nul, seuil impossible, double comptage, isolation, reproductibilité, cohérence exports et refus de dépense. Conception détaillée et implémentation à réaliser.
