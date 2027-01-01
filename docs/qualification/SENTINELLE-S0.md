@@ -18,3 +18,6 @@ Critères de sortie : audit bloquant réussi, lock versionné, build reproductib
 
 ## Preuves actualisées — 2027-01-01
 Run 53082075012, commit 105fb1ca7229b33a7be8eeafb568b43593b5df02 : engine, console, browser tous success. Audit high bloquant réussi. Backlog actualisé au commit 8f7e7ea1aee193cfd3753884b28e2b1712f0d937. Verdict candidat : CI positive, NON QUALIFIÉ pour promotion. Restent lock versionné incluant Playwright, npm ci sans mutation, revue indépendante, contrôle de la documentation et des écarts. Aucun déploiement.
+
+## Preuves complémentaires
+Run 53082396056 : moteur, console et navigateur success sur SHA 5e638a8cb2ef32355e774eb4c5aaba1587fa4d90 ; npm ci sur manifestes versionnés. Workflow temporaire à droits d’écriture supprimé par e68e6000f9e55b6a0089584b3cede692d0473c51. Rejouer CI sur candidat final et obtenir revue indépendante ; aucune promotion autorisée.
