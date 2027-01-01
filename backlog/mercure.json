@@ -1,6 +1,6 @@
 {
   "project": "MERCURE",
-  "version": 1,
+  "version": 2,
   "observedOn": "2027-01-01",
   "items": [
     {
@@ -22,7 +22,7 @@
     {
       "ref": "MER-003",
       "title": "Dossier de conception technique",
-      "status": "À réaliser",
+      "status": "Rédigé — revue en attente",
       "roadmapSprint": 0,
       "parent": "ARCH-2027-008",
       "priority": "P1"
@@ -30,7 +30,7 @@
     {
       "ref": "MER-004",
       "title": "Modèle de données FinOps",
-      "status": "À réaliser",
+      "status": "Modèle logique rédigé — migration non réalisée",
       "roadmapSprint": 0,
       "parent": "ARCH-2027-008",
       "priority": "P1"
@@ -38,7 +38,7 @@
     {
       "ref": "MER-005",
       "title": "Socle TypeScript",
-      "status": "À réaliser",
+      "status": "Partiel — moteur mémoire, CI positive",
       "roadmapSprint": 0,
       "parent": "ARCH-2027-008",
       "priority": "P1"
@@ -46,7 +46,7 @@
     {
       "ref": "MER-006",
       "title": "Console Angular",
-      "status": "À réaliser",
+      "status": "Développé — build en cours",
       "roadmapSprint": 0,
       "parent": "ARCH-2027-008",
       "priority": "P1"
@@ -54,7 +54,7 @@
     {
       "ref": "MER-007",
       "title": "CI/CD et tests",
-      "status": "À réaliser",
+      "status": "Partiel — workflow moteur et Angular configuré",
       "roadmapSprint": 0,
       "parent": "ARCH-2027-008",
       "priority": "P1"
