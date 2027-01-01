@@ -1,6 +1,6 @@
 {
   "project": "MERCURE",
-  "version": 8,
+  "version": 9,
   "observedOn": "2027-01-01",
   "items": [
     {
@@ -434,6 +434,78 @@
       "priority": "P1",
       "acceptance": "Cas limites seuils, reports, non-éligibilité, règle indisponible, doublons, arrondis, PQC-READY",
       "dependency": "Clôture S0, moteur ROI et règles REGULA qualifiées"
+    },
+    {
+      "ref": "MER-FIS-001",
+      "title": "Moteur fiscal générique",
+      "criteria": "Calcul déterministe décimal, plafonds, périodes, arrondis, règles injectées qualifiées",
+      "priority": "P1",
+      "roadmapSprint": 1,
+      "status": "Validé sponsor — planifié",
+      "source": "https://github.com/nicolasschirmer-lab/mercure/blob/779bf236d031f1f4a9b5aa172ba3f0dc67b63993/docs/architecture/DA-FISCAL-INTELLIGENCE.md",
+      "acceptance": "Calcul déterministe décimal, plafonds, périodes, arrondis, règles injectées qualifiées",
+      "parent": "DA-FISCAL-INTELLIGENCE",
+      "dependency": "Clôture S0 et qualification des règles"
+    },
+    {
+      "ref": "MER-FIS-002",
+      "title": "Simulation indépendant",
+      "criteria": "Micro/réel, IR/IS distincts, charges, TVA, amortissement et cotisations sans double comptage",
+      "priority": "P1",
+      "roadmapSprint": 1,
+      "status": "Validé sponsor — planifié",
+      "source": "https://github.com/nicolasschirmer-lab/mercure/blob/779bf236d031f1f4a9b5aa172ba3f0dc67b63993/docs/architecture/DA-FISCAL-INTELLIGENCE.md",
+      "acceptance": "Micro/réel, IR/IS distincts, charges, TVA, amortissement et cotisations sans double comptage",
+      "parent": "DA-FISCAL-INTELLIGENCE",
+      "dependency": "Clôture S0 et qualification des règles"
+    },
+    {
+      "ref": "MER-FIS-003",
+      "title": "Comparateur scénarios fiscaux",
+      "criteria": "Avant/après, flux datés, incertitude, aucun conseil définitif",
+      "priority": "P1",
+      "roadmapSprint": 1,
+      "status": "Validé sponsor — planifié",
+      "source": "https://github.com/nicolasschirmer-lab/mercure/blob/779bf236d031f1f4a9b5aa172ba3f0dc67b63993/docs/architecture/DA-FISCAL-INTELLIGENCE.md",
+      "acceptance": "Avant/après, flux datés, incertitude, aucun conseil définitif",
+      "parent": "DA-FISCAL-INTELLIGENCE",
+      "dependency": "Clôture S0 et qualification des règles"
+    },
+    {
+      "ref": "MER-FIS-004",
+      "title": "API fiscale autonome",
+      "criteria": "Contrat versionné, fournisseur REGULA ou compatible, refus si règle inconnue",
+      "priority": "P1",
+      "roadmapSprint": 1,
+      "status": "Validé sponsor — planifié",
+      "source": "https://github.com/nicolasschirmer-lab/mercure/blob/779bf236d031f1f4a9b5aa172ba3f0dc67b63993/docs/architecture/DA-FISCAL-INTELLIGENCE.md",
+      "acceptance": "Contrat versionné, fournisseur REGULA ou compatible, refus si règle inconnue",
+      "parent": "DA-FISCAL-INTELLIGENCE",
+      "dependency": "Clôture S0 et qualification des règles"
+    },
+    {
+      "ref": "MER-FIS-005",
+      "title": "Console Angular et packs",
+      "criteria": "Entitlements serveur, profils indépendants/entreprises/agriculture/mécénat/banque/API",
+      "priority": "P1",
+      "roadmapSprint": 1,
+      "status": "Validé sponsor — planifié",
+      "source": "https://github.com/nicolasschirmer-lab/mercure/blob/779bf236d031f1f4a9b5aa172ba3f0dc67b63993/docs/architecture/DA-FISCAL-INTELLIGENCE.md",
+      "acceptance": "Entitlements serveur, profils indépendants/entreprises/agriculture/mécénat/banque/API",
+      "parent": "DA-FISCAL-INTELLIGENCE",
+      "dependency": "Clôture S0 et qualification des règles"
+    },
+    {
+      "ref": "MER-FIS-006",
+      "title": "Qualification et packaging",
+      "criteria": "Tests standalone et combinés, isolation, export, compatibilité, PQC-READY",
+      "priority": "P1",
+      "roadmapSprint": 1,
+      "status": "Validé sponsor — planifié",
+      "source": "https://github.com/nicolasschirmer-lab/mercure/blob/779bf236d031f1f4a9b5aa172ba3f0dc67b63993/docs/architecture/DA-FISCAL-INTELLIGENCE.md",
+      "acceptance": "Tests standalone et combinés, isolation, export, compatibilité, PQC-READY",
+      "parent": "DA-FISCAL-INTELLIGENCE",
+      "dependency": "Clôture S0 et qualification des règles"
     }
   ]
 }
