@@ -35,3 +35,5 @@ jobs:
           done
       - name: Verify reservation integrity
         run: psql -X -v ON_ERROR_STOP=1 -f db/tests/reserve.sql
+      - name: Verify concurrent reservations
+        run: bash db/tests/concurrency.sh
