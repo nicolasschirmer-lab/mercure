@@ -1,6 +1,6 @@
 {
   "project": "MERCURE",
-  "version": 9,
+  "version": 10,
   "observedOn": "2027-01-01",
   "items": [
     {
@@ -506,6 +506,51 @@
       "acceptance": "Tests standalone et combinés, isolation, export, compatibilité, PQC-READY",
       "parent": "DA-FISCAL-INTELLIGENCE",
       "dependency": "Clôture S0 et qualification des règles"
+    },
+    {
+      "ref": "SH-005",
+      "owner": "MERCURE",
+      "title": "Financial preflight",
+      "priority": "P0",
+      "status": "Planifié — non développé",
+      "roadmapSprint": 0,
+      "parent": "SELF-HEALING"
+    },
+    {
+      "ref": "SH-TEC-04",
+      "owner": "MERCURE",
+      "title": "Devis versionné et acceptation horodatée",
+      "roadmapSprint": 1,
+      "priority": "P0",
+      "status": "Planifié — non développé",
+      "parent": "SELF-HEALING"
+    },
+    {
+      "ref": "SH-TEC-05",
+      "owner": "MERCURE",
+      "title": "Réservation et double autorisation",
+      "roadmapSprint": 1,
+      "priority": "P0",
+      "status": "Planifié — non développé",
+      "parent": "SELF-HEALING"
+    },
+    {
+      "ref": "SH-TEC-14",
+      "owner": "MERCURE",
+      "title": "Facturation électronique",
+      "roadmapSprint": 4,
+      "priority": "P1",
+      "status": "Planifié — non développé",
+      "parent": "SELF-HEALING"
+    },
+    {
+      "ref": "SH-TEC-15",
+      "owner": "MERCURE",
+      "title": "ROI et satisfaction",
+      "roadmapSprint": 5,
+      "priority": "P1",
+      "status": "Planifié — non développé",
+      "parent": "SELF-HEALING"
     }
   ]
 }
