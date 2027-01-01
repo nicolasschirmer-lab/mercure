@@ -1,6 +1,6 @@
 {
   "project": "MERCURE",
-  "version": 11,
+  "version": 12,
   "observedOn": "2027-01-01",
   "items": [
     {
@@ -522,9 +522,9 @@
       "title": "Devis versionné et acceptation horodatée",
       "roadmapSprint": 1,
       "priority": "P0",
-      "status": "En cours — politique de transition 9/9 PASS CI ; persistance et qualification indépendante restantes",
+      "status": "En cours — politique de transition 9/9 PASS, non-régression 15/15 PASS ; persistance et authentification à intégrer",
       "parent": "SELF-HEALING",
-      "evidence": "https://github.com/nicolasschirmer-lab/mercure/actions/runs/53180223532/job/164682026907"
+      "evidence": "https://github.com/nicolasschirmer-lab/mercure/actions/runs/53180223532"
     },
     {
       "ref": "SH-TEC-05",
