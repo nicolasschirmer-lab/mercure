@@ -16,3 +16,6 @@ DEV, INT, REC, PREPROD, PROD : cible mutualisée avec isolation des données, id
 
 ## Décisions ouvertes
 Contrats CITADEL/NOVA, granularité des tarifs, politique de rétention, benchmark PostgreSQL et modalités de rapprochement fournisseur. Aucun choix de fournisseur payant.
+
+## Socle candidat observé
+Angular 22.3.2 / TypeScript 6.0 / Node 24 : ADR-001. CI moteur, console et navigateur positive au run 53082075012. Le run 53082235722 confirme npm ci, audit high et build sur manifestes générés ; archivage et versionnement restent à vérifier. Aucun environnement distant ni isolation tenant effective livrés. Qualification indépendante et promotion restent interdites tant que les critères S0-EXIT-CHECKLIST ne sont pas satisfaits.
