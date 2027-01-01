@@ -1,0 +1,15 @@
+import {test} from "node:test";
+import assert from "node:assert/strict";
+import {money} from "../src/cost.ts";
+import {decideFinancialRequest,type FinancialRequest,type SponsorApproval} from "../src/financial-decision.ts";
+const eur=(n:bigint)=>money("EUR",n);
+const request:FinancialRequest={id:"r1",projectId:"maestro",action:"api",maximum:eur(1n)};
+const approval:SponsorApproval={requestId:"r1",projectId:"maestro",action:"api",maximum:eur(1n),expiresAt:200};
+const ctx={now:100,limit:eur(100n),spent:eur(0n),reserved:eur(0n),approval:null,verifiedFree:false};
+test("any positive cost requires sponsor approval",()=>assert.equal(decideFinancialRequest(request,ctx).status,"APPROVAL_REQUIRED"));
+test("unknown cost denied",()=>assert.equal(decideFinancialRequest({...request,maximum:null},ctx).reason,"UNKNOWN_COST"));
+test("zero cost must be verified",()=>{const r={...request,maximum:eur(0n)};assert.equal(decideFinancialRequest(r,ctx).status,"DENIED");assert.equal(decideFinancialRequest(r,{...ctx,verifiedFree:true}).status,"ELIGIBLE");});
+test("matching approval is eligible only",()=>assert.equal(decideFinancialRequest(request,{...ctx,approval}).status,"ELIGIBLE"));
+test("approval scope, expiration and cap are enforced",()=>{for(const a of [{...approval,projectId:"other"},{...approval,requestId:"r2"},{...approval,action:"other"},{...approval,expiresAt:100},{...approval,maximum:eur(0n)},{...approval,maximum:money("USD",1n)}])assert.equal(decideFinancialRequest(request,{...ctx,approval:a}).status,"DENIED");});
+test("budget availability does not override sponsor approval",()=>assert.equal(decideFinancialRequest(request,{...ctx,approval,spent:eur(100n)}).reason,"BUDGET_EXCEEDED"));
+test("invalid context denied",()=>assert.equal(decideFinancialRequest(request,{...ctx,now:NaN}).status,"DENIED"));
