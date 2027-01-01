@@ -1,6 +1,6 @@
 {
   "project": "MERCURE",
-  "version": 2,
+  "version": 3,
   "observedOn": "2027-01-01",
   "items": [
     {
@@ -38,7 +38,7 @@
     {
       "ref": "MER-005",
       "title": "Socle TypeScript",
-      "status": "Partiel — moteur mémoire, CI positive",
+      "status": "Partiel — moteur mémoire, tests CI réussis",
       "roadmapSprint": 0,
       "parent": "ARCH-2027-008",
       "priority": "P1"
@@ -46,7 +46,7 @@
     {
       "ref": "MER-006",
       "title": "Console Angular",
-      "status": "Développé — build en cours",
+      "status": "Développé — Angular 22, build et recette navigateur réussis",
       "roadmapSprint": 0,
       "parent": "ARCH-2027-008",
       "priority": "P1"
@@ -54,7 +54,7 @@
     {
       "ref": "MER-007",
       "title": "CI/CD et tests",
-      "status": "Partiel — workflow moteur et Angular configuré",
+      "status": "Partiel — trois jobs CI réussis, lock et npm ci en attente",
       "roadmapSprint": 0,
       "parent": "ARCH-2027-008",
       "priority": "P1"
@@ -62,7 +62,7 @@
     {
       "ref": "MER-008",
       "title": "Intégration BA Assistant",
-      "status": "À réaliser",
+      "status": "Registre BA synchronisé — commit da73fb1b3441a049004dbb34e9f49bce5c3d94aa",
       "roadmapSprint": 0,
       "parent": "ARCH-2027-008",
       "priority": "P1"
@@ -70,7 +70,7 @@
     {
       "ref": "MER-009",
       "title": "Qualification Sentinelle",
-      "status": "À réaliser",
+      "status": "Candidat — CI positive, qualification indépendante en attente",
       "roadmapSprint": 0,
       "parent": "ARCH-2027-008",
       "priority": "P1"
