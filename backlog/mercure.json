@@ -1,6 +1,6 @@
 {
   "project": "MERCURE",
-  "version": 6,
+  "version": 7,
   "observedOn": "2027-01-01",
   "items": [
     {
@@ -284,6 +284,106 @@
       "priority": "P2",
       "acceptance": "Alertes dédupliquées et auditables",
       "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-013",
+      "title": "Bibliothèque de scénarios",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-002",
+      "priority": "P1",
+      "acceptance": "Dix modèles paramétrables, versionnés et sourcés",
+      "dependency": "Clôture S0 et moteur ROI MER-ROI-002 ; ordonnancement détaillé à établir"
+    },
+    {
+      "ref": "MER-ROI-014",
+      "title": "Simulateur interactif Angular",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-002",
+      "priority": "P1",
+      "acceptance": "Comparaison pessimiste/nominal/optimiste avec hypothèses visibles",
+      "dependency": "Clôture S0 et moteur ROI MER-ROI-002 ; ordonnancement détaillé à établir"
+    },
+    {
+      "ref": "MER-ROI-015",
+      "title": "Analyse de sensibilité",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-002",
+      "priority": "P1",
+      "acceptance": "Variation des coûts, gains et délais, résultats reproductibles",
+      "dependency": "Clôture S0 et moteur ROI MER-ROI-002 ; ordonnancement détaillé à établir"
+    },
+    {
+      "ref": "MER-ROI-016",
+      "title": "Calcul inversé du seuil de rentabilité",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-002",
+      "priority": "P1",
+      "acceptance": "Seuil calculé ou impossibilité explicitée",
+      "dependency": "Clôture S0 et moteur ROI MER-ROI-002 ; ordonnancement détaillé à établir"
+    },
+    {
+      "ref": "MER-ROI-017",
+      "title": "Comparaison multicritère",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-002",
+      "priority": "P1",
+      "acceptance": "Critères et pondérations explicites, horizon et devise comparables",
+      "dependency": "Clôture S0 et moteur ROI MER-ROI-002 ; ordonnancement détaillé à établir"
+    },
+    {
+      "ref": "MER-ROI-018",
+      "title": "Historisation des simulations",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-002",
+      "priority": "P1",
+      "acceptance": "Instantané immuable des entrées, version du moteur et résultats",
+      "dependency": "Clôture S0 et moteur ROI MER-ROI-002 ; ordonnancement détaillé à établir"
+    },
+    {
+      "ref": "MER-ROI-019",
+      "title": "Export du dossier décisionnel PDF/Excel",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-002",
+      "priority": "P1",
+      "acceptance": "Exports cohérents avec simulation, hypothèses et limites",
+      "dependency": "Clôture S0 et moteur ROI MER-ROI-002 ; ordonnancement détaillé à établir"
+    },
+    {
+      "ref": "MER-ROI-020",
+      "title": "Simulation Monte-Carlo",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 2,
+      "parent": "ADR-ROI-002",
+      "priority": "P2",
+      "acceptance": "Distributions justifiées, graine reproductible, quantiles et limites",
+      "dependency": "Clôture S0 et moteur ROI MER-ROI-002 ; ordonnancement détaillé à établir"
+    },
+    {
+      "ref": "MER-ROI-021",
+      "title": "Recommandations économiques explicables",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 2,
+      "parent": "ADR-ROI-002",
+      "priority": "P2",
+      "acceptance": "Justification traçable, aucune décision automatique de dépense",
+      "dependency": "Clôture S0 et moteur ROI MER-ROI-002 ; ordonnancement détaillé à établir"
+    },
+    {
+      "ref": "MER-ROI-022",
+      "title": "Rapprochement prévisionnel/réel",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-002",
+      "priority": "P1",
+      "acceptance": "Écarts par période et catégorie, sans double comptage",
+      "dependency": "Clôture S0 et moteur ROI MER-ROI-002 ; ordonnancement détaillé à établir"
     }
   ]
 }
