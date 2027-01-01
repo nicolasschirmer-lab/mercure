@@ -39,3 +39,5 @@ jobs:
         run: bash db/tests/concurrency.sh
       - name: Verify settlement and release
         run: psql -X -v ON_ERROR_STOP=1 -f db/tests/finalize.sql
+      - name: Verify audit evidence
+        run: psql -X -v ON_ERROR_STOP=1 -f db/tests/audit.sql
