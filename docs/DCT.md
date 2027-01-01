@@ -16,3 +16,6 @@ Angular 22.3.2 et TypeScript 6.0 candidats : build et audit high réussis au run
 
 ## Reproductibilité des dépendances
 Manifestes console et Playwright versionnés après validation du run 53082235722 et transfert 53082340982. Le pipeline de qualification utilise npm ci sans correction automatique des dépendances (commit 5e638a8cb2ef32355e774eb4c5aaba1587fa4d90). Audit high bloquant. La qualification indépendante reste requise. Le workflow de transfert possède une permission d’écriture limitée par son déclencheur et sa destination à la branche candidate ; il devra être retiré après usage.
+
+## ROI & Value Management (S1)
+ADR-ROI-001 accepté. Modèle cible : investissement, flux daté, scénario versionné, hypothèse, observation et résultat de calcul ; tenant, projet, devise et provenance obligatoires. Moteur pur déterministe, précision monétaire entière, actualisation avec convention documentée ; résultats indéfinis explicites. API versionnée et console Angular. Contrats ATLAS/MAESTRO en lecture ; aucune autorisation de dépense issue du ROI. Qualification Sentinelle indépendante et intégrée. Conception détaillée et migrations à réaliser.
