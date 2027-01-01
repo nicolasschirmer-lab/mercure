@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {canTransitionQuote as can} from '../src/quote-lifecycle.mjs';
+const valid={actorAuthorized:true,currentVersion:true,unexpired:true,termsMatch:true};
+test('offer requires valid terms',()=>{assert.equal(can('DRAFT','OFFERED',{termsValid:true}),true);assert.equal(can('DRAFT','OFFERED'),false)});
+test('accept exact current unexpired terms',()=>assert.equal(can('OFFERED','ACCEPTED',valid),true));
+for(const key of Object.keys(valid)) test('deny missing '+key,()=>assert.equal(can('OFFERED','ACCEPTED',{...valid,[key]:false}),false));
+test('terminal states immutable',()=>{for(const state of ['ACCEPTED','REJECTED','EXPIRED','SUPERSEDED']) assert.equal(can(state,'OFFERED',valid),false)});
+test('unknown transitions denied',()=>assert.equal(can('OFFERED','RUNNING',valid),false));
+test('expiry requires proof',()=>{assert.equal(can('OFFERED','EXPIRED'),false);assert.equal(can('OFFERED','EXPIRED',{expired:true}),true)});
