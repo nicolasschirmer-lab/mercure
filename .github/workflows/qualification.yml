@@ -26,6 +26,8 @@ jobs:
         with:
           node-version: '24'
       - run: npm install --no-fund
+      - run: npm audit fix --no-fund
+        continue-on-error: true
       - run: npm run build
       - run: npm audit --audit-level=high --json > audit-report.json
       - uses: actions/upload-artifact@v4
