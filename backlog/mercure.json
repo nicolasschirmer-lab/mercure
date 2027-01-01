@@ -1,6 +1,6 @@
 {
   "project": "MERCURE",
-  "version": 4,
+  "version": 5,
   "observedOn": "2027-01-01",
   "items": [
     {
@@ -74,6 +74,96 @@
       "roadmapSprint": 0,
       "parent": "ARCH-2027-008",
       "priority": "P1"
+    },
+    {
+      "ref": "MER-010",
+      "title": "Contrat événement de consommation",
+      "status": "Planifié — non démarré",
+      "roadmapSprint": 1,
+      "parent": "ARCH-2027-008",
+      "priority": "P1",
+      "acceptance": "Rejeter contexte tenant absent et doublons conflictuels",
+      "dependency": "Clôture S0 et qualification indépendante"
+    },
+    {
+      "ref": "MER-011",
+      "title": "Catalogue tarifaire versionné",
+      "status": "Planifié — non démarré",
+      "roadmapSprint": 1,
+      "parent": "ARCH-2027-008",
+      "priority": "P1",
+      "acceptance": "Sélection déterministe par date, devise et unité",
+      "dependency": "Clôture S0 et qualification indépendante"
+    },
+    {
+      "ref": "MER-012",
+      "title": "Calcul et rapprochement des coûts",
+      "status": "Planifié — non démarré",
+      "roadmapSprint": 1,
+      "parent": "ARCH-2027-008",
+      "priority": "P1",
+      "acceptance": "Calcul entier exact et événements idempotents",
+      "dependency": "Clôture S0 et qualification indépendante"
+    },
+    {
+      "ref": "MER-013",
+      "title": "Persistance PostgreSQL et isolation",
+      "status": "Planifié — non démarré",
+      "roadmapSprint": 2,
+      "parent": "ARCH-2027-008",
+      "priority": "P1",
+      "acceptance": "Clés tenant composites, tests RLS et concurrence",
+      "dependency": "Clôture S0 et qualification indépendante"
+    },
+    {
+      "ref": "MER-014",
+      "title": "Réservations atomiques",
+      "status": "Planifié — non démarré",
+      "roadmapSprint": 2,
+      "parent": "ARCH-2027-008",
+      "priority": "P1",
+      "acceptance": "Aucun dépassement autorisé lors de réservations concurrentes",
+      "dependency": "Clôture S0 et qualification indépendante"
+    },
+    {
+      "ref": "MER-015",
+      "title": "Alertes de seuil",
+      "status": "Planifié — non démarré",
+      "roadmapSprint": 3,
+      "parent": "ARCH-2027-008",
+      "priority": "P1",
+      "acceptance": "Alertes dédupliquées et auditables",
+      "dependency": "Clôture S0 et qualification indépendante"
+    },
+    {
+      "ref": "MER-016",
+      "title": "Tableau de bord FinOps",
+      "status": "Planifié — non démarré",
+      "roadmapSprint": 4,
+      "parent": "ARCH-2027-008",
+      "priority": "P1",
+      "acceptance": "Agrégats par tenant et devise sans mélange",
+      "dependency": "Clôture S0 et qualification indépendante"
+    },
+    {
+      "ref": "MER-017",
+      "title": "Contrats CITADEL et NOVA",
+      "status": "Planifié — non démarré",
+      "roadmapSprint": 5,
+      "parent": "ARCH-2027-008",
+      "priority": "P1",
+      "acceptance": "Contexte vérifié et refus avant appel payant",
+      "dependency": "Clôture S0 et qualification indépendante"
+    },
+    {
+      "ref": "MER-018",
+      "title": "Qualification globale",
+      "status": "Planifié — non démarré",
+      "roadmapSprint": 6,
+      "parent": "ARCH-2027-008",
+      "priority": "P1",
+      "acceptance": "Tests indépendants, sécurité et preuves de promotion",
+      "dependency": "Clôture S0 et qualification indépendante"
     }
   ]
 }
