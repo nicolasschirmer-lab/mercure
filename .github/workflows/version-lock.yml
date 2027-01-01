@@ -1,0 +1,33 @@
+name: Version validated manifests
+on:
+  push:
+    branches: [feature/s0-foundation]
+    paths: ['.github/workflows/version-lock.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  version:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/s0-foundation
+      - uses: actions/download-artifact@v4
+        with:
+          name: mercure-reproducible-manifests
+          run-id: 53082235722
+          github-token: ${{ github.token }}
+          path: apps/console
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci && npm audit --audit-level=high && npm run build
+        working-directory: apps/console
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apps/console/package.json apps/console/package-lock.json
+          git diff --cached --quiet && exit 0
+          git commit -m "MER-007: version validated dependency manifests"
+          git push origin HEAD:refs/heads/feature/s0-foundation
