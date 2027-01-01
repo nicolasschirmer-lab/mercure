@@ -13,3 +13,6 @@ Calcul exact, rejet entrées invalides, isolation tenant, doublons, limites de p
 
 ## Incrément frontend et qualification
 Angular 22.3.2 et TypeScript 6.0 candidats : build et audit high réussis au run 53081850983. ADR-001 documente la migration. Console locale sans API, simulation EUR uniquement, calcul entier partagé avec le moteur. Quatre scénarios Playwright Chromium couvrent refus, autorisation, limite exacte et saisie invalide ; run 53082003294 en cours. Lock candidat archivé mais non versionné ; npm ci et qualification indépendante restent bloquants. Le registre mémoire ne fournit ni persistance ni isolation tenant ni atomicité interprocessus.
+
+## Reproductibilité des dépendances
+Manifestes console et Playwright versionnés après validation du run 53082235722 et transfert 53082340982. Le pipeline de qualification utilise npm ci sans correction automatique des dépendances (commit 5e638a8cb2ef32355e774eb4c5aaba1587fa4d90). Audit high bloquant. La qualification indépendante reste requise. Le workflow de transfert possède une permission d’écriture limitée par son déclencheur et sa destination à la branche candidate ; il devra être retiré après usage.
