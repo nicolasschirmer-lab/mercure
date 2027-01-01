@@ -1,6 +1,6 @@
 {
   "project": "MERCURE",
-  "version": 7,
+  "version": 8,
   "observedOn": "2027-01-01",
   "items": [
     {
@@ -384,6 +384,56 @@
       "priority": "P1",
       "acceptance": "Écarts par période et catégorie, sans double comptage",
       "dependency": "Clôture S0 et moteur ROI MER-ROI-002 ; ordonnancement détaillé à établir"
+    },
+    {
+      "ref": "MER-TAX-001",
+      "title": "Éligibilité mécénat et contrat REGULA",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-TAX-001",
+      "priority": "P1",
+      "acceptance": "Régime réel, bénéficiaire, contreparties, date, juridiction, version et preuve; inconnu = indéterminé",
+      "dependency": "Clôture S0, moteur ROI et règles REGULA qualifiées"
+    },
+    {
+      "ref": "MER-TAX-002",
+      "title": "Calcul réduction fiscale et plafonds",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-TAX-001",
+      "priority": "P1",
+      "acceptance": "Coût de revient, taux 60/40 et exception aide alimentaire, plafond annuel partagé, reports 5 exercices, impôt disponible; pas de double comptage",
+      "dependency": "Clôture S0, moteur ROI et règles REGULA qualifiées"
+    },
+    {
+      "ref": "MER-TAX-003",
+      "title": "Simulation ROI après fiscalité",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-TAX-001",
+      "priority": "P1",
+      "acceptance": "Séparer réduction théorique, imputable et reportable; flux datés, coût résiduel, scénario sans avantage",
+      "dependency": "Clôture S0, moteur ROI et règles REGULA qualifiées"
+    },
+    {
+      "ref": "MER-TAX-004",
+      "title": "API et console Angular mécénat",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-TAX-001",
+      "priority": "P1",
+      "acceptance": "API versionnée, isolation donateur, hypothèses et justificatifs, aucune déclaration automatique",
+      "dependency": "Clôture S0, moteur ROI et règles REGULA qualifiées"
+    },
+    {
+      "ref": "MER-TAX-005",
+      "title": "Qualification SENTINELLE",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-TAX-001",
+      "priority": "P1",
+      "acceptance": "Cas limites seuils, reports, non-éligibilité, règle indisponible, doublons, arrondis, PQC-READY",
+      "dependency": "Clôture S0, moteur ROI et règles REGULA qualifiées"
     }
   ]
 }
