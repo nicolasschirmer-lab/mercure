@@ -1,6 +1,6 @@
 {
   "project": "MERCURE",
-  "version": 3,
+  "version": 4,
   "observedOn": "2027-01-01",
   "items": [
     {
@@ -54,7 +54,7 @@
     {
       "ref": "MER-007",
       "title": "CI/CD et tests",
-      "status": "Partiel — trois jobs CI réussis, lock et npm ci en attente",
+      "status": "CI reproductible positive — run 53082514211, lock versionné, workflow temporaire supprimé",
       "roadmapSprint": 0,
       "parent": "ARCH-2027-008",
       "priority": "P1"
@@ -62,7 +62,7 @@
     {
       "ref": "MER-008",
       "title": "Intégration BA Assistant",
-      "status": "Registre BA synchronisé — commit da73fb1b3441a049004dbb34e9f49bce5c3d94aa",
+      "status": "Registre BA synchronisé — commit 36529c0e56f44a0f4b71d8f5bc67e313182b9870",
       "roadmapSprint": 0,
       "parent": "ARCH-2027-008",
       "priority": "P1"
@@ -70,7 +70,7 @@
     {
       "ref": "MER-009",
       "title": "Qualification Sentinelle",
-      "status": "Candidat — CI positive, qualification indépendante en attente",
+      "status": "Candidat — CI positive, dossier actualisé, revue indépendante bloquante",
       "roadmapSprint": 0,
       "parent": "ARCH-2027-008",
       "priority": "P1"
