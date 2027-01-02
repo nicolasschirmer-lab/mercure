@@ -17,7 +17,8 @@
       "status": "Rédigé — revue en attente",
       "roadmapSprint": 0,
       "parent": "ARCH-2027-008",
-      "priority": "P1"
+      "priority": "P1",
+      "scopeAlignment": "MERCURE owns invoice issuance, billing and FinOps; FACTELIA owns operational collection; FINELION reusable financial algorithms."
     },
     {
       "ref": "MER-003",
@@ -25,7 +26,8 @@
       "status": "Rédigé — revue en attente",
       "roadmapSprint": 0,
       "parent": "ARCH-2027-008",
-      "priority": "P1"
+      "priority": "P1",
+      "scopeAlignment": "Versioned API contracts, no duplicate fiscal invoice ledger, explicit calculation and rule provenance."
     },
     {
       "ref": "MER-004",
@@ -93,7 +95,8 @@
       "parent": "ARCH-2027-008",
       "priority": "P1",
       "acceptance": "Sélection déterministe par date, devise et unité",
-      "dependency": "Clôture S0 et qualification indépendante"
+      "dependency": "Clôture S0 et qualification indépendante",
+      "scopeAlignment": "Versioned tariffs consumed by billing; distinguish contract price from financial calculation."
     },
     {
       "ref": "MER-012",
@@ -103,7 +106,8 @@
       "parent": "ARCH-2027-008",
       "priority": "P1",
       "acceptance": "Calcul entier exact et événements idempotents",
-      "dependency": "Clôture S0 et qualification indépendante"
+      "dependency": "Clôture S0 et qualification indépendante",
+      "scopeAlignment": "Preserve FinOps cost reconciliation; distinct from customer payment reconciliation in FACTELIA."
     },
     {
       "ref": "MER-013",
@@ -213,7 +217,8 @@
       "parent": "ADR-ROI-001",
       "priority": "P1",
       "acceptance": "Taux explicite, TRI ambigu signalé",
-      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer",
+      "scopeAlignment": "Reuse FINELION VAN/TRI primitives after parity and contract qualification; MERCURE owns ROI orchestration."
     },
     {
       "ref": "MER-ROI-006",
@@ -403,7 +408,8 @@
       "parent": "ADR-TAX-001",
       "priority": "P1",
       "acceptance": "Coût de revient, taux 60/40 et exception aide alimentaire, plafond annuel partagé, reports 5 exercices, impôt disponible; pas de double comptage",
-      "dependency": "Clôture S0, moteur ROI et règles REGULA qualifiées"
+      "dependency": "Clôture S0, moteur ROI et règles REGULA qualifiées",
+      "scopeAlignment": "REGULA sourced obligations and INGENELION versioned rules; no duplicated tax policy."
     },
     {
       "ref": "MER-TAX-003",
@@ -445,7 +451,8 @@
       "source": "https://github.com/nicolasschirmer-lab/mercure/blob/779bf236d031f1f4a9b5aa172ba3f0dc67b63993/docs/architecture/DA-FISCAL-INTELLIGENCE.md",
       "acceptance": "Calcul déterministe décimal, plafonds, périodes, arrondis, règles injectées qualifiées",
       "parent": "DA-FISCAL-INTELLIGENCE",
-      "dependency": "Clôture S0 et qualification des règles"
+      "dependency": "Clôture S0 et qualification des règles",
+      "scopeAlignment": "Fiscal orchestration remains MERCURE; reuse qualified financial primitives and declarative rules."
     },
     {
       "ref": "MER-FIS-002",
@@ -524,7 +531,8 @@
       "priority": "P0",
       "status": "En cours — politique de transition 9/9 PASS, non-régression 15/15 PASS ; persistance et authentification à intégrer",
       "parent": "SELF-HEALING",
-      "evidence": "https://github.com/nicolasschirmer-lab/mercure/actions/runs/53180223532"
+      "evidence": "https://github.com/nicolasschirmer-lab/mercure/actions/runs/53180223532",
+      "scopeAlignment": "Canonical quote issuance/acceptance service; FACTELIA consumes for commercial follow-up."
     },
     {
       "ref": "SH-TEC-05",
@@ -542,7 +550,8 @@
       "roadmapSprint": 4,
       "priority": "P1",
       "status": "Planifié — non développé",
-      "parent": "SELF-HEALING"
+      "parent": "SELF-HEALING",
+      "scopeAlignment": "Parent overlap MER-FE-001–015; preserve reference; no separate invoice engine."
     },
     {
       "ref": "SH-TEC-15",
@@ -553,5 +562,40 @@
       "status": "Planifié — non développé",
       "parent": "SELF-HEALING"
     }
-  ]
+  ],
+  "scopeReconciliation": {
+    "status": "CANDIDATE",
+    "baseline": "278e900265cdd5060969f49eab6d698b4fbb08b0",
+    "retained": 56,
+    "updatedRefs": [
+      "MER-002",
+      "MER-003",
+      "MER-012",
+      "MER-ROI-005",
+      "MER-TAX-002",
+      "MER-FIS-001",
+      "SH-TEC-04",
+      "SH-TEC-14",
+      "MER-011"
+    ],
+    "pendingReferences": [
+      "MER-FE-001",
+      "MER-FE-002",
+      "MER-FE-003",
+      "MER-FE-004",
+      "MER-FE-005",
+      "MER-FE-006",
+      "MER-FE-007",
+      "MER-FE-008",
+      "MER-FE-009",
+      "MER-FE-010",
+      "MER-FE-011",
+      "MER-FE-012",
+      "MER-FE-013",
+      "MER-FE-014",
+      "MER-FE-015"
+    ],
+    "source": "https://github.com/nicolasschirmer-lab/mercure/issues/2",
+    "limitations": "MER-FE individual definitions and branch inventory not verified; no addition or deletion; existing acceptance and status preserved"
+  }
 }
