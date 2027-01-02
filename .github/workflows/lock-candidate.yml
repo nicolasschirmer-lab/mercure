@@ -1,0 +1,31 @@
+name: Reproducible lock candidate
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/lock-candidate.yml'
+permissions:
+  contents: read
+jobs:
+  lock:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/console
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm install --save-dev --save-exact @playwright/test
+      - run: npm ci
+      - run: npm audit --audit-level=high
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mercure-reproducible-manifests
+          path: |
+            apps/console/package.json
+            apps/console/package-lock.json

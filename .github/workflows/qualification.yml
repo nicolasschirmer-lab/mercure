@@ -1,0 +1,61 @@
+name: MERCURE qualification
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  engine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm test
+      - name: Quote lifecycle policy
+        run: node --test tests/quote-lifecycle.test.mjs
+  console:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: apps/console
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: npm run build
+      - run: npm audit --audit-level=high --json > audit-report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mercure-console-candidate
+          path: apps/console/dist/console
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mercure-console-lock-candidate
+          path: apps/console/package-lock.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mercure-audit-diagnostics
+          path: |
+            apps/console/audit-report.json
+            apps/console/package-lock.json
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: apps/console
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test

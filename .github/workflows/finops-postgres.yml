@@ -1,0 +1,45 @@
+name: MERCURE PostgreSQL qualification
+on:
+  push:
+    branches: [feature/s0-foundation]
+    paths: ['db/**', '.github/workflows/finops-postgres.yml']
+  pull_request:
+    paths: ['db/**', '.github/workflows/finops-postgres.yml']
+permissions:
+  contents: read
+jobs:
+  postgres:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: mercure_test
+          POSTGRES_PASSWORD: fixture_only
+          POSTGRES_DB: mercure_test
+        ports: ['5432:5432']
+        options: --health-cmd "pg_isready -U mercure_test" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      PGHOST: localhost
+      PGUSER: mercure_test
+      PGPASSWORD: fixture_only
+      PGDATABASE: mercure_test
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply migrations
+        run: |
+          set -eu
+          for migration in db/migrations/*.sql; do
+            psql -X -v ON_ERROR_STOP=1 -f "$migration"
+          done
+      - name: Verify reservation integrity
+        run: psql -X -v ON_ERROR_STOP=1 -f db/tests/reserve.sql
+      - name: Verify concurrent reservations
+        run: bash db/tests/concurrency.sh
+      - name: Verify settlement and release
+        run: psql -X -v ON_ERROR_STOP=1 -f db/tests/finalize.sql
+      - name: Verify audit evidence
+        run: psql -X -v ON_ERROR_STOP=1 -f db/tests/audit.sql
+      - name: Verify audit protection
+        run: psql -X -v ON_ERROR_STOP=1 -f db/tests/audit-protection.sql

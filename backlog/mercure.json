@@ -1,0 +1,601 @@
+{
+  "project": "MERCURE",
+  "version": 12,
+  "observedOn": "2027-01-01",
+  "items": [
+    {
+      "ref": "MER-001",
+      "title": "Initialisation GitHub",
+      "status": "Réalisé",
+      "roadmapSprint": 0,
+      "parent": "ARCH-2027-008",
+      "priority": "P1"
+    },
+    {
+      "ref": "MER-002",
+      "title": "Dossier d’architecture",
+      "status": "Rédigé — revue en attente",
+      "roadmapSprint": 0,
+      "parent": "ARCH-2027-008",
+      "priority": "P1",
+      "scopeAlignment": "MERCURE owns invoice issuance, billing and FinOps; FACTELIA owns operational collection; FINELION reusable financial algorithms."
+    },
+    {
+      "ref": "MER-003",
+      "title": "Dossier de conception technique",
+      "status": "Rédigé — revue en attente",
+      "roadmapSprint": 0,
+      "parent": "ARCH-2027-008",
+      "priority": "P1",
+      "scopeAlignment": "Versioned API contracts, no duplicate fiscal invoice ledger, explicit calculation and rule provenance."
+    },
+    {
+      "ref": "MER-004",
+      "title": "Modèle de données FinOps",
+      "status": "Modèle logique rédigé — migration non réalisée",
+      "roadmapSprint": 0,
+      "parent": "ARCH-2027-008",
+      "priority": "P1"
+    },
+    {
+      "ref": "MER-005",
+      "title": "Socle TypeScript",
+      "status": "Partiel — moteur mémoire, tests CI réussis",
+      "roadmapSprint": 0,
+      "parent": "ARCH-2027-008",
+      "priority": "P1"
+    },
+    {
+      "ref": "MER-006",
+      "title": "Console Angular",
+      "status": "Développé — Angular 22, build et recette navigateur réussis",
+      "roadmapSprint": 0,
+      "parent": "ARCH-2027-008",
+      "priority": "P1"
+    },
+    {
+      "ref": "MER-007",
+      "title": "CI/CD et tests",
+      "status": "CI reproductible positive — run 53082514211, lock versionné, workflow temporaire supprimé",
+      "roadmapSprint": 0,
+      "parent": "ARCH-2027-008",
+      "priority": "P1"
+    },
+    {
+      "ref": "MER-008",
+      "title": "Intégration BA Assistant",
+      "status": "Registre BA synchronisé — commit 36529c0e56f44a0f4b71d8f5bc67e313182b9870",
+      "roadmapSprint": 0,
+      "parent": "ARCH-2027-008",
+      "priority": "P1"
+    },
+    {
+      "ref": "MER-009",
+      "title": "Qualification Sentinelle",
+      "status": "Candidat — CI positive, dossier actualisé, revue indépendante bloquante",
+      "roadmapSprint": 0,
+      "parent": "ARCH-2027-008",
+      "priority": "P1"
+    },
+    {
+      "ref": "MER-010",
+      "title": "Contrat événement de consommation",
+      "status": "Planifié — non démarré",
+      "roadmapSprint": 1,
+      "parent": "ARCH-2027-008",
+      "priority": "P1",
+      "acceptance": "Rejeter contexte tenant absent et doublons conflictuels",
+      "dependency": "Clôture S0 et qualification indépendante"
+    },
+    {
+      "ref": "MER-011",
+      "title": "Catalogue tarifaire versionné",
+      "status": "Planifié — non démarré",
+      "roadmapSprint": 1,
+      "parent": "ARCH-2027-008",
+      "priority": "P1",
+      "acceptance": "Sélection déterministe par date, devise et unité",
+      "dependency": "Clôture S0 et qualification indépendante",
+      "scopeAlignment": "Versioned tariffs consumed by billing; distinguish contract price from financial calculation."
+    },
+    {
+      "ref": "MER-012",
+      "title": "Calcul et rapprochement des coûts",
+      "status": "Planifié — non démarré",
+      "roadmapSprint": 1,
+      "parent": "ARCH-2027-008",
+      "priority": "P1",
+      "acceptance": "Calcul entier exact et événements idempotents",
+      "dependency": "Clôture S0 et qualification indépendante",
+      "scopeAlignment": "Preserve FinOps cost reconciliation; distinct from customer payment reconciliation in FACTELIA."
+    },
+    {
+      "ref": "MER-013",
+      "title": "Persistance PostgreSQL et isolation",
+      "status": "Planifié — non démarré",
+      "roadmapSprint": 2,
+      "parent": "ARCH-2027-008",
+      "priority": "P1",
+      "acceptance": "Clés tenant composites, tests RLS et concurrence",
+      "dependency": "Clôture S0 et qualification indépendante"
+    },
+    {
+      "ref": "MER-014",
+      "title": "Réservations atomiques",
+      "status": "Planifié — non démarré",
+      "roadmapSprint": 2,
+      "parent": "ARCH-2027-008",
+      "priority": "P1",
+      "acceptance": "Aucun dépassement autorisé lors de réservations concurrentes",
+      "dependency": "Clôture S0 et qualification indépendante"
+    },
+    {
+      "ref": "MER-015",
+      "title": "Alertes de seuil",
+      "status": "Planifié — non démarré",
+      "roadmapSprint": 3,
+      "parent": "ARCH-2027-008",
+      "priority": "P1",
+      "acceptance": "Alertes dédupliquées et auditables",
+      "dependency": "Clôture S0 et qualification indépendante"
+    },
+    {
+      "ref": "MER-016",
+      "title": "Tableau de bord FinOps",
+      "status": "Planifié — non démarré",
+      "roadmapSprint": 4,
+      "parent": "ARCH-2027-008",
+      "priority": "P1",
+      "acceptance": "Agrégats par tenant et devise sans mélange",
+      "dependency": "Clôture S0 et qualification indépendante"
+    },
+    {
+      "ref": "MER-017",
+      "title": "Contrats CITADEL et NOVA",
+      "status": "Planifié — non démarré",
+      "roadmapSprint": 5,
+      "parent": "ARCH-2027-008",
+      "priority": "P1",
+      "acceptance": "Contexte vérifié et refus avant appel payant",
+      "dependency": "Clôture S0 et qualification indépendante"
+    },
+    {
+      "ref": "MER-018",
+      "title": "Qualification globale",
+      "status": "Planifié — non démarré",
+      "roadmapSprint": 6,
+      "parent": "ARCH-2027-008",
+      "priority": "P1",
+      "acceptance": "Tests indépendants, sécurité et preuves de promotion",
+      "dependency": "Clôture S0 et qualification indépendante"
+    },
+    {
+      "ref": "MER-ROI-001",
+      "title": "Référentiel des investissements",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P1",
+      "acceptance": "Flux sourcés, devise et horizon",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-002",
+      "title": "Moteur TCO et ROI",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P1",
+      "acceptance": "Coût nul indéfini, calcul reproductible",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-003",
+      "title": "Valorisation des gains de productivité",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P1",
+      "acceptance": "Séparer économies et productivité sans double comptage",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-004",
+      "title": "ROI prévisionnel et réel",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P1",
+      "acceptance": "Séparer hypothèses et observations",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-005",
+      "title": "VAN, TRI et Payback",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P1",
+      "acceptance": "Taux explicite, TRI ambigu signalé",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer",
+      "scopeAlignment": "Reuse FINELION VAN/TRI primitives after parity and contract qualification; MERCURE owns ROI orchestration."
+    },
+    {
+      "ref": "MER-ROI-006",
+      "title": "Scénarios pessimiste, nominal, optimiste",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P1",
+      "acceptance": "Hypothèses versionnées",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-007",
+      "title": "Comparateur multiprojet",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P1",
+      "acceptance": "Comparaison à horizon et devise cohérents",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-008",
+      "title": "Tableau de bord Angular",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P1",
+      "acceptance": "Affichage hypothèses et incertitude",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-009",
+      "title": "API REST autonome",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P1",
+      "acceptance": "OpenAPI, scopes et isolation tenant",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-010",
+      "title": "Intégration ATLAS et MAESTRO",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P1",
+      "acceptance": "Priorisation sans autorisation financière implicite",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-011",
+      "title": "Qualification Sentinelle",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P1",
+      "acceptance": "Tests indépendants et intégrés",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-012",
+      "title": "Alertes de dérive de rentabilité",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-001",
+      "priority": "P2",
+      "acceptance": "Alertes dédupliquées et auditables",
+      "dependency": "Clôture S0 ; dépendances techniques à ordonnancer"
+    },
+    {
+      "ref": "MER-ROI-013",
+      "title": "Bibliothèque de scénarios",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-002",
+      "priority": "P1",
+      "acceptance": "Dix modèles paramétrables, versionnés et sourcés",
+      "dependency": "Clôture S0 et moteur ROI MER-ROI-002 ; ordonnancement détaillé à établir"
+    },
+    {
+      "ref": "MER-ROI-014",
+      "title": "Simulateur interactif Angular",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-002",
+      "priority": "P1",
+      "acceptance": "Comparaison pessimiste/nominal/optimiste avec hypothèses visibles",
+      "dependency": "Clôture S0 et moteur ROI MER-ROI-002 ; ordonnancement détaillé à établir"
+    },
+    {
+      "ref": "MER-ROI-015",
+      "title": "Analyse de sensibilité",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-002",
+      "priority": "P1",
+      "acceptance": "Variation des coûts, gains et délais, résultats reproductibles",
+      "dependency": "Clôture S0 et moteur ROI MER-ROI-002 ; ordonnancement détaillé à établir"
+    },
+    {
+      "ref": "MER-ROI-016",
+      "title": "Calcul inversé du seuil de rentabilité",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-002",
+      "priority": "P1",
+      "acceptance": "Seuil calculé ou impossibilité explicitée",
+      "dependency": "Clôture S0 et moteur ROI MER-ROI-002 ; ordonnancement détaillé à établir"
+    },
+    {
+      "ref": "MER-ROI-017",
+      "title": "Comparaison multicritère",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-002",
+      "priority": "P1",
+      "acceptance": "Critères et pondérations explicites, horizon et devise comparables",
+      "dependency": "Clôture S0 et moteur ROI MER-ROI-002 ; ordonnancement détaillé à établir"
+    },
+    {
+      "ref": "MER-ROI-018",
+      "title": "Historisation des simulations",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-002",
+      "priority": "P1",
+      "acceptance": "Instantané immuable des entrées, version du moteur et résultats",
+      "dependency": "Clôture S0 et moteur ROI MER-ROI-002 ; ordonnancement détaillé à établir"
+    },
+    {
+      "ref": "MER-ROI-019",
+      "title": "Export du dossier décisionnel PDF/Excel",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-002",
+      "priority": "P1",
+      "acceptance": "Exports cohérents avec simulation, hypothèses et limites",
+      "dependency": "Clôture S0 et moteur ROI MER-ROI-002 ; ordonnancement détaillé à établir"
+    },
+    {
+      "ref": "MER-ROI-020",
+      "title": "Simulation Monte-Carlo",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 2,
+      "parent": "ADR-ROI-002",
+      "priority": "P2",
+      "acceptance": "Distributions justifiées, graine reproductible, quantiles et limites",
+      "dependency": "Clôture S0 et moteur ROI MER-ROI-002 ; ordonnancement détaillé à établir"
+    },
+    {
+      "ref": "MER-ROI-021",
+      "title": "Recommandations économiques explicables",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 2,
+      "parent": "ADR-ROI-002",
+      "priority": "P2",
+      "acceptance": "Justification traçable, aucune décision automatique de dépense",
+      "dependency": "Clôture S0 et moteur ROI MER-ROI-002 ; ordonnancement détaillé à établir"
+    },
+    {
+      "ref": "MER-ROI-022",
+      "title": "Rapprochement prévisionnel/réel",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-ROI-002",
+      "priority": "P1",
+      "acceptance": "Écarts par période et catégorie, sans double comptage",
+      "dependency": "Clôture S0 et moteur ROI MER-ROI-002 ; ordonnancement détaillé à établir"
+    },
+    {
+      "ref": "MER-TAX-001",
+      "title": "Éligibilité mécénat et contrat REGULA",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-TAX-001",
+      "priority": "P1",
+      "acceptance": "Régime réel, bénéficiaire, contreparties, date, juridiction, version et preuve; inconnu = indéterminé",
+      "dependency": "Clôture S0, moteur ROI et règles REGULA qualifiées"
+    },
+    {
+      "ref": "MER-TAX-002",
+      "title": "Calcul réduction fiscale et plafonds",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-TAX-001",
+      "priority": "P1",
+      "acceptance": "Coût de revient, taux 60/40 et exception aide alimentaire, plafond annuel partagé, reports 5 exercices, impôt disponible; pas de double comptage",
+      "dependency": "Clôture S0, moteur ROI et règles REGULA qualifiées",
+      "scopeAlignment": "REGULA sourced obligations and INGENELION versioned rules; no duplicated tax policy."
+    },
+    {
+      "ref": "MER-TAX-003",
+      "title": "Simulation ROI après fiscalité",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-TAX-001",
+      "priority": "P1",
+      "acceptance": "Séparer réduction théorique, imputable et reportable; flux datés, coût résiduel, scénario sans avantage",
+      "dependency": "Clôture S0, moteur ROI et règles REGULA qualifiées"
+    },
+    {
+      "ref": "MER-TAX-004",
+      "title": "API et console Angular mécénat",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-TAX-001",
+      "priority": "P1",
+      "acceptance": "API versionnée, isolation donateur, hypothèses et justificatifs, aucune déclaration automatique",
+      "dependency": "Clôture S0, moteur ROI et règles REGULA qualifiées"
+    },
+    {
+      "ref": "MER-TAX-005",
+      "title": "Qualification SENTINELLE",
+      "status": "Validé sponsor — planifié",
+      "roadmapSprint": 1,
+      "parent": "ADR-TAX-001",
+      "priority": "P1",
+      "acceptance": "Cas limites seuils, reports, non-éligibilité, règle indisponible, doublons, arrondis, PQC-READY",
+      "dependency": "Clôture S0, moteur ROI et règles REGULA qualifiées"
+    },
+    {
+      "ref": "MER-FIS-001",
+      "title": "Moteur fiscal générique",
+      "criteria": "Calcul déterministe décimal, plafonds, périodes, arrondis, règles injectées qualifiées",
+      "priority": "P1",
+      "roadmapSprint": 1,
+      "status": "Validé sponsor — planifié",
+      "source": "https://github.com/nicolasschirmer-lab/mercure/blob/779bf236d031f1f4a9b5aa172ba3f0dc67b63993/docs/architecture/DA-FISCAL-INTELLIGENCE.md",
+      "acceptance": "Calcul déterministe décimal, plafonds, périodes, arrondis, règles injectées qualifiées",
+      "parent": "DA-FISCAL-INTELLIGENCE",
+      "dependency": "Clôture S0 et qualification des règles",
+      "scopeAlignment": "Fiscal orchestration remains MERCURE; reuse qualified financial primitives and declarative rules."
+    },
+    {
+      "ref": "MER-FIS-002",
+      "title": "Simulation indépendant",
+      "criteria": "Micro/réel, IR/IS distincts, charges, TVA, amortissement et cotisations sans double comptage",
+      "priority": "P1",
+      "roadmapSprint": 1,
+      "status": "Validé sponsor — planifié",
+      "source": "https://github.com/nicolasschirmer-lab/mercure/blob/779bf236d031f1f4a9b5aa172ba3f0dc67b63993/docs/architecture/DA-FISCAL-INTELLIGENCE.md",
+      "acceptance": "Micro/réel, IR/IS distincts, charges, TVA, amortissement et cotisations sans double comptage",
+      "parent": "DA-FISCAL-INTELLIGENCE",
+      "dependency": "Clôture S0 et qualification des règles"
+    },
+    {
+      "ref": "MER-FIS-003",
+      "title": "Comparateur scénarios fiscaux",
+      "criteria": "Avant/après, flux datés, incertitude, aucun conseil définitif",
+      "priority": "P1",
+      "roadmapSprint": 1,
+      "status": "Validé sponsor — planifié",
+      "source": "https://github.com/nicolasschirmer-lab/mercure/blob/779bf236d031f1f4a9b5aa172ba3f0dc67b63993/docs/architecture/DA-FISCAL-INTELLIGENCE.md",
+      "acceptance": "Avant/après, flux datés, incertitude, aucun conseil définitif",
+      "parent": "DA-FISCAL-INTELLIGENCE",
+      "dependency": "Clôture S0 et qualification des règles"
+    },
+    {
+      "ref": "MER-FIS-004",
+      "title": "API fiscale autonome",
+      "criteria": "Contrat versionné, fournisseur REGULA ou compatible, refus si règle inconnue",
+      "priority": "P1",
+      "roadmapSprint": 1,
+      "status": "Validé sponsor — planifié",
+      "source": "https://github.com/nicolasschirmer-lab/mercure/blob/779bf236d031f1f4a9b5aa172ba3f0dc67b63993/docs/architecture/DA-FISCAL-INTELLIGENCE.md",
+      "acceptance": "Contrat versionné, fournisseur REGULA ou compatible, refus si règle inconnue",
+      "parent": "DA-FISCAL-INTELLIGENCE",
+      "dependency": "Clôture S0 et qualification des règles"
+    },
+    {
+      "ref": "MER-FIS-005",
+      "title": "Console Angular et packs",
+      "criteria": "Entitlements serveur, profils indépendants/entreprises/agriculture/mécénat/banque/API",
+      "priority": "P1",
+      "roadmapSprint": 1,
+      "status": "Validé sponsor — planifié",
+      "source": "https://github.com/nicolasschirmer-lab/mercure/blob/779bf236d031f1f4a9b5aa172ba3f0dc67b63993/docs/architecture/DA-FISCAL-INTELLIGENCE.md",
+      "acceptance": "Entitlements serveur, profils indépendants/entreprises/agriculture/mécénat/banque/API",
+      "parent": "DA-FISCAL-INTELLIGENCE",
+      "dependency": "Clôture S0 et qualification des règles"
+    },
+    {
+      "ref": "MER-FIS-006",
+      "title": "Qualification et packaging",
+      "criteria": "Tests standalone et combinés, isolation, export, compatibilité, PQC-READY",
+      "priority": "P1",
+      "roadmapSprint": 1,
+      "status": "Validé sponsor — planifié",
+      "source": "https://github.com/nicolasschirmer-lab/mercure/blob/779bf236d031f1f4a9b5aa172ba3f0dc67b63993/docs/architecture/DA-FISCAL-INTELLIGENCE.md",
+      "acceptance": "Tests standalone et combinés, isolation, export, compatibilité, PQC-READY",
+      "parent": "DA-FISCAL-INTELLIGENCE",
+      "dependency": "Clôture S0 et qualification des règles"
+    },
+    {
+      "ref": "SH-005",
+      "owner": "MERCURE",
+      "title": "Financial preflight",
+      "priority": "P0",
+      "status": "Planifié — non développé",
+      "roadmapSprint": 0,
+      "parent": "SELF-HEALING"
+    },
+    {
+      "ref": "SH-TEC-04",
+      "owner": "MERCURE",
+      "title": "Devis versionné et acceptation horodatée",
+      "roadmapSprint": 1,
+      "priority": "P0",
+      "status": "En cours — politique de transition 9/9 PASS, non-régression 15/15 PASS ; persistance et authentification à intégrer",
+      "parent": "SELF-HEALING",
+      "evidence": "https://github.com/nicolasschirmer-lab/mercure/actions/runs/53180223532",
+      "scopeAlignment": "Canonical quote issuance/acceptance service; FACTELIA consumes for commercial follow-up."
+    },
+    {
+      "ref": "SH-TEC-05",
+      "owner": "MERCURE",
+      "title": "Réservation et double autorisation",
+      "roadmapSprint": 1,
+      "priority": "P0",
+      "status": "Planifié — non développé",
+      "parent": "SELF-HEALING"
+    },
+    {
+      "ref": "SH-TEC-14",
+      "owner": "MERCURE",
+      "title": "Facturation électronique",
+      "roadmapSprint": 4,
+      "priority": "P1",
+      "status": "Planifié — non développé",
+      "parent": "SELF-HEALING",
+      "scopeAlignment": "Parent overlap MER-FE-001–015; preserve reference; no separate invoice engine."
+    },
+    {
+      "ref": "SH-TEC-15",
+      "owner": "MERCURE",
+      "title": "ROI et satisfaction",
+      "roadmapSprint": 5,
+      "priority": "P1",
+      "status": "Planifié — non développé",
+      "parent": "SELF-HEALING"
+    }
+  ],
+  "scopeReconciliation": {
+    "status": "CANDIDATE",
+    "baseline": "278e900265cdd5060969f49eab6d698b4fbb08b0",
+    "retained": 56,
+    "updatedRefs": [
+      "MER-002",
+      "MER-003",
+      "MER-012",
+      "MER-ROI-005",
+      "MER-TAX-002",
+      "MER-FIS-001",
+      "SH-TEC-04",
+      "SH-TEC-14",
+      "MER-011"
+    ],
+    "pendingReferences": [
+      "MER-FE-001",
+      "MER-FE-002",
+      "MER-FE-003",
+      "MER-FE-004",
+      "MER-FE-005",
+      "MER-FE-006",
+      "MER-FE-007",
+      "MER-FE-008",
+      "MER-FE-009",
+      "MER-FE-010",
+      "MER-FE-011",
+      "MER-FE-012",
+      "MER-FE-013",
+      "MER-FE-014",
+      "MER-FE-015"
+    ],
+    "source": "https://github.com/nicolasschirmer-lab/mercure/issues/2",
+    "limitations": "MER-FE individual definitions and branch inventory not verified; no addition or deletion; existing acceptance and status preserved"
+  }
+}
